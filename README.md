@@ -2,7 +2,7 @@
 
 # Slot Game Reel Configuration – Data Scientist Homework
 
-# 拉霸遊戲轉輪配置設計（資料科學作業）
+# 拉霸遊戲轉輪配置設計
 
 ---
 
